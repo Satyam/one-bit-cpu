@@ -257,7 +257,7 @@ C   X  0    3 0xd   0   1   0    0
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Loads</string>
+          <string>LDx</string>
         </entry>
         <entry>
           <string>Testdata</string>
@@ -298,7 +298,7 @@ program(1,1,2,2)
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Ands</string>
+          <string>ANDx</string>
         </entry>
         <entry>
           <string>Testdata</string>
@@ -363,7 +363,7 @@ program(3,3,1,3,3,4,4,1,4,4)
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Ors</string>
+          <string>ORx</string>
         </entry>
         <entry>
           <string>Testdata</string>
@@ -428,7 +428,7 @@ program(5,5,1,5,5,6,6,1,6,6)
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Xnors</string>
+          <string>XNOR</string>
         </entry>
         <entry>
           <string>Testdata</string>
@@ -468,7 +468,7 @@ program(7,7,7,7)
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Stos</string>
+          <string>STOx</string>
         </entry>
         <entry>
           <string>Testdata</string>
@@ -512,39 +512,39 @@ program(8,9,7,8,9,0)
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>IOens</string>
+          <string>IOEN</string>
         </entry>
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>Clk RST X1  A I Data RR
+            <dataString>Clk RST X1  A I  Data  RR
 
 #       LD  IEN LD IEN  LD
 program(1, 10,  1, 10,  1)
 
 # reset
-0    1  1   0 1  z    0
-1    1  1   0 1  z    0
+0    1  1   0  1  z    0
+1    1  1   0  1  z    0
 
 # LD  1
-0    0  0   0 1  1    0
-1    0  1   1 10 1    1
+0    0  0   0  1  1    0
+1    0  1   1 10  1    1
 
 # IEN 0
-0    0  0   1 10 0    1
-1    0  1   2 1  0    1
+0    0  0   1 10  0    1
+1    0  1   2  1  0    1
 
 # LD  1
-0    0  0   2 1  1    1
-1    0  1   3 10 1    0
+0    0  0   2  1  1    1
+1    0  1   3 10  1    0
 
 # IEN 1
-0    0  0   3 10 1    0
-1    0  1   4 1 1    0
+0    0  0   3 10  1    0
+1    0  1   4  1  1    0
 
 # LD  1
-0    0  0   4 1  1    0
-1    0  1   5 0 1    1
+0    0  0   4  1  1    0
+1    0  1   5  0  1    1
   </dataString>
           </testData>
         </entry>
