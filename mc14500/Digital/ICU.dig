@@ -10,17 +10,32 @@
     </visualElement>
     <visualElement>
       <elementName>MC14512.dig</elementName>
-      <elementAttributes/>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>MC14512</string>
+        </entry>
+      </elementAttributes>
       <pos x="1320" y="60"/>
     </visualElement>
     <visualElement>
       <elementName>MC14599.dig</elementName>
-      <elementAttributes/>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>MC14599</string>
+        </entry>
+      </elementAttributes>
       <pos x="1320" y="300"/>
     </visualElement>
     <visualElement>
       <elementName>MC14599.dig</elementName>
-      <elementAttributes/>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>MC14599</string>
+        </entry>
+      </elementAttributes>
       <pos x="1320" y="580"/>
     </visualElement>
     <visualElement>
