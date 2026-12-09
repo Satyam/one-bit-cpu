@@ -55,7 +55,7 @@
         </entry>
         <entry>
           <string>Data</string>
-          <data>0,f,c,d</data>
+          <data>11,81,d0,d</data>
         </entry>
         <entry>
           <string>lastDataFile</string>
@@ -123,6 +123,10 @@
           <boolean>true</boolean>
         </entry>
         <entry>
+          <string>Label</string>
+          <string>Clk</string>
+        </entry>
+        <entry>
           <string>Frequency</string>
           <int>20</int>
         </entry>
@@ -137,6 +141,10 @@
     <visualElement>
       <elementName>Reset</elementName>
       <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Rst</string>
+        </entry>
         <entry>
           <string>invertOutput</string>
           <boolean>false</boolean>
