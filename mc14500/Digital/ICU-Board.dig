@@ -672,7 +672,7 @@
         </entry>
         <entry>
           <string>Data</string>
-          <data>11,81,d0,d</data>
+          <data>60,80,81,82</data>
         </entry>
         <entry>
           <string>lastDataFile</string>
@@ -694,29 +694,6 @@
         </entry>
       </elementAttributes>
       <pos x="460" y="220"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Counter</elementName>
-      <elementAttributes>
-        <entry>
-          <string>valueIsProbe</string>
-          <boolean>true</boolean>
-        </entry>
-        <entry>
-          <string>Bits</string>
-          <int>8</int>
-        </entry>
-        <entry>
-          <string>isProgramCounter</string>
-          <boolean>true</boolean>
-        </entry>
-      </elementAttributes>
-      <pos x="160" y="200"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Const</elementName>
-      <elementAttributes/>
-      <pos x="140" y="200"/>
     </visualElement>
     <visualElement>
       <elementName>Const</elementName>
@@ -908,7 +885,7 @@
 Counter</string>
         </entry>
       </elementAttributes>
-      <pos x="140" y="120"/>
+      <pos x="140" y="100"/>
     </visualElement>
     <visualElement>
       <elementName>Text</elementName>
@@ -1336,6 +1313,11 @@ Memory</string>
       <elementAttributes/>
       <pos x="1140" y="500"/>
     </visualElement>
+    <visualElement>
+      <elementName>8bit counter with async clear.dig</elementName>
+      <elementAttributes/>
+      <pos x="160" y="180"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
@@ -1373,10 +1355,6 @@ Memory</string>
     <wire>
       <p1 x="220" y="200"/>
       <p2 x="280" y="200"/>
-    </wire>
-    <wire>
-      <p1 x="140" y="200"/>
-      <p2 x="160" y="200"/>
     </wire>
     <wire>
       <p1 x="620" y="200"/>
@@ -1503,7 +1481,7 @@ Memory</string>
       <p2 x="440" y="220"/>
     </wire>
     <wire>
-      <p1 x="100" y="220"/>
+      <p1 x="140" y="220"/>
       <p2 x="160" y="220"/>
     </wire>
     <wire>
@@ -1516,15 +1494,15 @@ Memory</string>
     </wire>
     <wire>
       <p1 x="20" y="540"/>
-      <p2 x="140" y="540"/>
-    </wire>
-    <wire>
-      <p1 x="140" y="540"/>
-      <p2 x="620" y="540"/>
+      <p2 x="100" y="540"/>
     </wire>
     <wire>
       <p1 x="620" y="540"/>
       <p2 x="1240" y="540"/>
+    </wire>
+    <wire>
+      <p1 x="100" y="540"/>
+      <p2 x="620" y="540"/>
     </wire>
     <wire>
       <p1 x="1200" y="480"/>
@@ -1607,10 +1585,6 @@ Memory</string>
       <p2 x="340" y="240"/>
     </wire>
     <wire>
-      <p1 x="140" y="240"/>
-      <p2 x="160" y="240"/>
-    </wire>
-    <wire>
       <p1 x="480" y="240"/>
       <p2 x="540" y="240"/>
     </wire>
@@ -1627,6 +1601,10 @@ Memory</string>
       <p2 x="1440" y="180"/>
     </wire>
     <wire>
+      <p1 x="100" y="180"/>
+      <p2 x="160" y="180"/>
+    </wire>
+    <wire>
       <p1 x="1240" y="500"/>
       <p2 x="1320" y="500"/>
     </wire>
@@ -1635,7 +1613,7 @@ Memory</string>
       <p2 x="1200" y="500"/>
     </wire>
     <wire>
-      <p1 x="100" y="500"/>
+      <p1 x="140" y="500"/>
       <p2 x="760" y="500"/>
     </wire>
     <wire>
@@ -1727,8 +1705,8 @@ Memory</string>
       <p2 x="900" y="280"/>
     </wire>
     <wire>
-      <p1 x="100" y="220"/>
-      <p2 x="100" y="500"/>
+      <p1 x="100" y="180"/>
+      <p2 x="100" y="540"/>
     </wire>
     <wire>
       <p1 x="520" y="100"/>
@@ -1743,8 +1721,8 @@ Memory</string>
       <p2 x="1000" y="640"/>
     </wire>
     <wire>
-      <p1 x="140" y="240"/>
-      <p2 x="140" y="540"/>
+      <p1 x="140" y="220"/>
+      <p2 x="140" y="500"/>
     </wire>
     <wire>
       <p1 x="1420" y="20"/>
