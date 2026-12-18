@@ -497,7 +497,37 @@
           <rotation rotation="1"/>
         </entry>
       </elementAttributes>
-      <pos x="-240" y="460"/>
+      <pos x="-240" y="520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Delay</elementName>
+      <elementAttributes>
+        <entry>
+          <string>delayTime</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="520" y="520"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Delay</elementName>
+      <elementAttributes>
+        <entry>
+          <string>delayTime</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="140" y="160"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Delay</elementName>
+      <elementAttributes>
+        <entry>
+          <string>delayTime</string>
+          <int>4</int>
+        </entry>
+      </elementAttributes>
+      <pos x="880" y="20"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -538,8 +568,12 @@
       <p2 x="1200" y="840"/>
     </wire>
     <wire>
-      <p1 x="500" y="520"/>
+      <p1 x="560" y="520"/>
       <p2 x="580" y="520"/>
+    </wire>
+    <wire>
+      <p1 x="500" y="520"/>
+      <p2 x="520" y="520"/>
     </wire>
     <wire>
       <p1 x="1140" y="780"/>
@@ -599,7 +633,7 @@
     </wire>
     <wire>
       <p1 x="80" y="660"/>
-      <p2 x="880" y="660"/>
+      <p2 x="860" y="660"/>
     </wire>
     <wire>
       <p1 x="1140" y="660"/>
@@ -614,7 +648,11 @@
       <p2 x="-200" y="660"/>
     </wire>
     <wire>
-      <p1 x="880" y="20"/>
+      <p1 x="860" y="20"/>
+      <p2 x="880" y="20"/>
+    </wire>
+    <wire>
+      <p1 x="920" y="20"/>
       <p2 x="940" y="20"/>
     </wire>
     <wire>
@@ -634,10 +672,6 @@
       <p2 x="580" y="540"/>
     </wire>
     <wire>
-      <p1 x="120" y="160"/>
-      <p2 x="200" y="160"/>
-    </wire>
-    <wire>
       <p1 x="640" y="480"/>
       <p2 x="680" y="480"/>
     </wire>
@@ -648,6 +682,14 @@
     <wire>
       <p1 x="680" y="480"/>
       <p2 x="1200" y="480"/>
+    </wire>
+    <wire>
+      <p1 x="180" y="160"/>
+      <p2 x="200" y="160"/>
+    </wire>
+    <wire>
+      <p1 x="120" y="160"/>
+      <p2 x="140" y="160"/>
     </wire>
     <wire>
       <p1 x="80" y="740"/>
@@ -750,20 +792,16 @@
       <p2 x="460" y="260"/>
     </wire>
     <wire>
-      <p1 x="-240" y="300"/>
-      <p2 x="-240" y="420"/>
+      <p1 x="-240" y="520"/>
+      <p2 x="-240" y="660"/>
     </wire>
     <wire>
-      <p1 x="-240" y="460"/>
-      <p2 x="-240" y="660"/>
+      <p1 x="-240" y="300"/>
+      <p2 x="-240" y="480"/>
     </wire>
     <wire>
       <p1 x="720" y="200"/>
       <p2 x="720" y="600"/>
-    </wire>
-    <wire>
-      <p1 x="880" y="20"/>
-      <p2 x="880" y="660"/>
     </wire>
     <wire>
       <p1 x="1040" y="-20"/>
@@ -774,12 +812,12 @@
       <p2 x="-180" y="460"/>
     </wire>
     <wire>
-      <p1 x="500" y="520"/>
-      <p2 x="500" y="580"/>
-    </wire>
-    <wire>
       <p1 x="500" y="340"/>
       <p2 x="500" y="500"/>
+    </wire>
+    <wire>
+      <p1 x="500" y="520"/>
+      <p2 x="500" y="580"/>
     </wire>
     <wire>
       <p1 x="820" y="80"/>
@@ -812,6 +850,10 @@
     <wire>
       <p1 x="-60" y="300"/>
       <p2 x="-60" y="600"/>
+    </wire>
+    <wire>
+      <p1 x="860" y="20"/>
+      <p2 x="860" y="660"/>
     </wire>
     <wire>
       <p1 x="540" y="240"/>
