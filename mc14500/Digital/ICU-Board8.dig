@@ -1488,7 +1488,7 @@ Memory</string>
 
 # reset
 1   1      0      x     x    0    0    0  1  0  0  0
-0   1      0      x     x    0    0    0  1  0  0  0
+0   1      0      x     x    1    0    0  1  0  0  0
 
 # JMP 0
 0   0      0      x     x    1    0    0  1  0  0  0
@@ -1522,7 +1522,7 @@ program(0xc0, 0x13, 0x81, 0x12, 0x90, 0)
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-60" y="600"/>
+      <pos x="-160" y="580"/>
     </visualElement>
     <visualElement>
       <elementName>Not</elementName>
